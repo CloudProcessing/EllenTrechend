@@ -7,6 +7,8 @@ and install it with the shutdown policy.
 
 The script is launching three separate processes to clean up windows garbage. Like the fairy tale creature's heads, providing uneven performance. The main process acts like as a sentinel waiting for jobs to finish, aggregates the results and puts the corresponding event into the application event log.
 
+With verbose parameter the user folder cleaning process acts little longer wiping out files before folders.
+
 ### 📄 License
 This project is licensed under the **Apache License 2.0** - see the [LICENSE](LICENSE) file for the full text.
 
